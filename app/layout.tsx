@@ -6,7 +6,7 @@ export const metadata = {
     "Personal portfolio of Sumit Chugh, Electrical Engineering student at Penn State University.",
 };
 
-export default function RootLayout({ children }) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
       <body>{children}</body>
